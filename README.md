@@ -23,3 +23,10 @@ FPK 不包含 /var/run/docker.sock 挂载，不访问宿主机 Docker 管理接�
 ## 源码
 
 源码保存在私有仓库，不随公开下载仓发布。
+
+## 当前发布包
+
+- FPK：`downloads/HuaxiaQunying-2.10.6-all-Feiniu-NoDockerSock.fpk`
+- SHA256：`01bd33ad2eebc4f920850d3aa6b6d63722cfd4e957633767b540c2989773d011`
+- 镜像 digest：`xiaoluya/mythcards:2.10.6@sha256:d1b83c54f91250fc55b962e68f647d3516d8d61e9344fa724053f6290318a924`
+- 支持 x86 与 ARM；平台标记 all；不挂载宿主机 Docker 管理接口；数据目录位于套件内。
