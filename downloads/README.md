@@ -7,4 +7,4 @@
 ## v2.10.6
 
 - `HuaxiaQunying-2.10.6-all-Feiniu-NoDockerSock.fpk`
-- SHA256：`01bd33ad2eebc4f920850d3aa6b6d63722cfd4e957633767b540c2989773d011`
+- SHA256：`64c842def847d7d60c0c9011f49f5ec7312a65d2333d94afdeab5ad7ef249c0e`
